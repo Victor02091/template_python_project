@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.5](https://github.com/Victor02091/template_python_project/compare/v0.6.4...v0.6.5) (2026-11-29)
+
+
+### Bug Fixes
+
+* verify release-please changelog workflow ([40df07d](https://github.com/Victor02091/template_python_project/commit/40df07d8f8715040ef6732948a346f71a7fdf583))
+
 ## [0.6.4](https://github.com/Victor02091/template_python_project/compare/v0.6.3...v0.6.4) (2026-11-29)
 
 
