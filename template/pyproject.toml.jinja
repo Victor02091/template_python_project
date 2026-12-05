@@ -40,11 +40,11 @@ docs = [
 {%- endif %}
 
 [build-system]
-requires = ["setuptools", "wheel"]
-build-backend = "setuptools.build_meta"
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.hatch.build.targets.wheel]
+packages = ["src/{{ project_slug }}"]
 
 [project.scripts]
 # command-name = "package.module:function"
