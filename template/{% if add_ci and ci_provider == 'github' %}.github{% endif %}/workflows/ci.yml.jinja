@@ -21,16 +21,15 @@ jobs:
 
       - name: Install uv
         uses: astral-sh/setup-uv@v10.3.2
-
-      - name: Set up Python
-        run: uv python install {{ python_version }}
+        with:
+          enable-cache: true
 
       - name: Install dependencies
         run: uv sync --frozen
 
       - name: Linting (Ruff)
         run: uv run ruff check src tests
-      
+
       {% if add_type_checking -%}
       - name: Type Checking ({{ "Mypy" if type_checker == "mypy" else "Astral Ty" }})
         run: uv run {{ "mypy" if type_checker == "mypy" else "ty check" }}
