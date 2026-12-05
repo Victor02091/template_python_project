@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.6.5](https://github.com/Victor02091/template_python_project/compare/v0.6.4...v0.6.5) (2026-12-05)
+
+
+### Bug Fixes
+
+* remove usleess python installation step in ci ([5e6c111](https://github.com/Victor02091/template_python_project/commit/5e6c1112d7780c76927272a5733cc58a34b8a890))
+* verify release-please changelog workflow ([40df07d](https://github.com/Victor02091/template_python_project/commit/40df07d8f8715040ef6732948a346f71a7fdf583))
+
+
+### Performance Improvements
+
+* use hatchling for faster builds ([60b764f](https://github.com/Victor02091/template_python_project/commit/60b764f4368236fb214e337b65b02a3078ad44bb))
+
 ## [0.6.4](https://github.com/Victor02091/template_python_project/compare/v0.6.3...v0.6.4) (2026-11-29)
 
 
